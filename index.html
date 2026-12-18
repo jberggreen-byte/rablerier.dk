@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rablerier · Niels Karl Nielsen</title>
-  <meta name="description" content="Rablerier af Niels Karl Nielsen. Køb bogen hos Saxo.">
+  <meta name="description" content="Rablerier af Niels Karl Nielsen. Find bogen hos Saxo, Plusbog og iMusic.">
   <link rel="canonical" href="https://rablerier.dk/">
   <meta property="og:type" content="book">
   <meta property="og:title" content="Rablerier · Niels Karl Nielsen">
-  <meta property="og:description" content="Rablerier af Niels Karl Nielsen. Køb bogen hos Saxo.">
+  <meta property="og:description" content="Rablerier af Niels Karl Nielsen. Find bogen hos Saxo, Plusbog og iMusic.">
   <meta property="og:image" content="https://rablerier.dk/Rablerier-niels-karl-nielsen.webp">
   <meta property="og:url" content="https://rablerier.dk/">
   <meta property="og:locale" content="da_DK">
@@ -46,9 +46,20 @@
     }
     h1 { margin: 0; font-size: 1.6rem; font-weight: normal; letter-spacing: 0.04em; }
     .author { margin: -16px 0 0; font-size: 1rem; color: #5c5850; font-style: italic; }
+    .shops { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: -4px; }
+    .shops-label {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #7a756b;
+    }
+    .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; }
     .buy {
       display: inline-block;
-      padding: 11px 26px;
+      min-width: 104px;
+      padding: 10px 22px;
       border: 1px solid #2aa9c9;
       border-radius: 999px;
       color: #15758f;
@@ -65,12 +76,19 @@
 </head>
 <body>
   <main>
-    <a class="cover" href="https://www.saxo.com/dk/rablerier_bog_9788740991260" aria-label="Køb Rablerier hos Saxo">
+    <a class="cover" href="https://www.saxo.com/dk/rablerier_bog_9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Saxo (åbner i nyt vindue)">
       <img src="Rablerier-niels-karl-nielsen.webp" width="532" height="799" alt="Forsiden af bogen Rablerier af Niels Karl Nielsen">
     </a>
     <h1>Rablerier</h1>
     <p class="author">Niels Karl Nielsen</p>
-    <a class="buy" href="https://www.saxo.com/dk/rablerier_bog_9788740991260">Køb bogen hos Saxo</a>
+    <nav class="shops" aria-label="Hvor bogen kan findes">
+      <p class="shops-label" id="shops-label">Find bogen hos</p>
+      <div class="buttons">
+        <a class="buy" href="https://www.saxo.com/dk/rablerier_bog_9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Saxo (åbner i nyt vindue)">Saxo</a>
+        <a class="buy" href="https://www.plusbog.dk/rablerier-niels-karl-nielsen-9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Plusbog (åbner i nyt vindue)">Plusbog</a>
+        <a class="buy" href="https://imusic.dk/books/9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos iMusic (åbner i nyt vindue)">iMusic</a>
+      </div>
+    </nav>
   </main>
 </body>
 </html>
