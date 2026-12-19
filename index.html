@@ -4,91 +4,438 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rablerier · Niels Karl Nielsen</title>
-  <meta name="description" content="Rablerier af Niels Karl Nielsen. Find bogen hos Saxo, Plusbog og iMusic.">
+  <meta name="description" content="Rablerier er en personlig og ærlig erindringsbog af Niels Karl Nielsen. Indfald og udfald, humor, aldring, erindring og kærlighed. Find bogen hos Saxo, Plusbog og iMusic.">
   <link rel="canonical" href="https://rablerier.dk/">
   <meta property="og:type" content="book">
   <meta property="og:title" content="Rablerier · Niels Karl Nielsen">
-  <meta property="og:description" content="Rablerier af Niels Karl Nielsen. Find bogen hos Saxo, Plusbog og iMusic.">
-  <meta property="og:image" content="https://rablerier.dk/Rablerier-niels-karl-nielsen.webp">
+  <meta property="og:description" content="En personlig og eftertænksom erindringsbog af Niels Karl Nielsen om et helt liv, musik, natur, familien og det, der virkelig tæller.">
+  <meta property="og:image" content="https://rablerier.dk/images/rablerier-bog.jpg">
+  <meta property="og:image:width" content="755">
+  <meta property="og:image:height" content="1230">
+  <meta property="og:image:alt" content="Bogen Rablerier af Niels Karl Nielsen stående på højkant">
   <meta property="og:url" content="https://rablerier.dk/">
   <meta property="og:locale" content="da_DK">
-  <meta name="twitter:card" content="summary">
+  <meta property="book:isbn" content="9788740991260">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#f4efe6">
   <style>
-    :root { color-scheme: light; }
+    :root {
+      color-scheme: light;
+      --bg: #f4efe6;
+      --surface: #faf7f1;
+      --ink: #262420;
+      --ink-soft: #565149;
+      --ink-muted: #787268;
+      --rule: #e2d9ca;
+      --accent: #15758f;
+      --accent-bright: #2aa9c9;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+
     * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      -webkit-font-smoothing: antialiased;
+    }
+
     body {
       min-height: 100vh;
       min-height: 100dvh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #f4efe6;
-      color: #2b2a27;
-      font-family: Georgia, "Times New Roman", serif;
-      text-align: center;
-      padding: 32px 20px;
+      line-height: 1.72;
     }
-    main { display: flex; flex-direction: column; align-items: center; gap: 24px; }
-    .cover { display: block; line-height: 0; border-radius: 3px; }
+
+    .page {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 64px 28px 56px;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(220px, 310px) minmax(0, 1fr);
+      gap: 48px 56px;
+      align-items: center;
+      padding-bottom: 56px;
+    }
+
+    .cover {
+      display: block;
+      line-height: 0;
+      border-radius: 4px;
+      justify-self: center;
+      width: 100%;
+      max-width: 310px;
+    }
+
     .cover img {
       display: block;
-      width: min(78vw, 340px);
+      width: 100%;
       height: auto;
-      border-radius: 3px;
-      box-shadow: 0 14px 34px rgba(20, 30, 40, 0.28), 0 3px 8px rgba(20, 30, 40, 0.18);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border-radius: 4px;
+      box-shadow: 0 18px 40px rgba(28, 30, 34, 0.16), 0 4px 12px rgba(28, 30, 34, 0.1);
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
     }
-    .cover:hover img, .cover:focus-visible img {
+
+    .cover:hover img,
+    .cover:focus-visible img {
       transform: translateY(-3px);
-      box-shadow: 0 20px 42px rgba(20, 30, 40, 0.32), 0 4px 10px rgba(20, 30, 40, 0.2);
+      box-shadow: 0 24px 48px rgba(28, 30, 34, 0.2), 0 6px 14px rgba(28, 30, 34, 0.12);
     }
-    h1 { margin: 0; font-size: 1.6rem; font-weight: normal; letter-spacing: 0.04em; }
-    .author { margin: -16px 0 0; font-size: 1rem; color: #5c5850; font-style: italic; }
-    .shops { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: -4px; }
+
+    .hero-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.1rem, 4vw, 2.75rem);
+      font-weight: normal;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+    }
+
+    .author {
+      margin: 8px 0 0;
+      font-size: 1.15rem;
+      color: var(--ink-soft);
+      font-style: italic;
+    }
+
+    .tagline {
+      margin: 24px 0 0;
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: var(--ink);
+      max-width: 44ch;
+    }
+
+    .shops {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .section-label,
     .shops-label {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 0.78rem;
+      font-family: var(--sans);
+      font-size: 0.74rem;
+      font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #7a756b;
+      color: var(--ink-muted);
     }
-    .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 12px;
+    }
+
     .buy {
       display: inline-block;
       min-width: 104px;
       padding: 10px 22px;
-      border: 1px solid #2aa9c9;
+      border: 1px solid var(--accent-bright);
       border-radius: 999px;
-      color: #15758f;
+      color: var(--accent);
       background: transparent;
       text-decoration: none;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 0.95rem;
+      text-align: center;
+      font-family: var(--sans);
+      font-size: 0.92rem;
       letter-spacing: 0.02em;
-      transition: background 0.2s ease, color 0.2s ease;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
     }
-    .buy:hover, .buy:focus-visible { background: #2aa9c9; color: #fff; }
-    a:focus-visible { outline: 2px solid #15758f; outline-offset: 3px; }
+
+    .buy:hover,
+    .buy:focus-visible {
+      background: var(--accent-bright);
+      border-color: var(--accent-bright);
+      color: #fff;
+    }
+
+    /* Sections */
+    .section {
+      border-top: 1px solid var(--rule);
+      padding: 48px 0;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(200px, 0.75fr);
+      gap: 36px 56px;
+      align-items: start;
+      margin-top: 18px;
+    }
+
+    .prose p {
+      margin: 0 0 18px;
+      font-size: 1.03rem;
+      color: var(--ink);
+    }
+
+    .prose p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .quote {
+      margin: 28px 0 0;
+      padding: 4px 0 4px 20px;
+      border-left: 2px solid var(--accent-bright);
+      font-style: italic;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--ink-soft);
+    }
+
+    .facts {
+      margin: 0;
+      padding: 20px 22px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      font-family: var(--sans);
+    }
+
+    .facts-row {
+      padding: 9px 0;
+      border-bottom: 1px solid #ece5d9;
+    }
+
+    .facts-row:first-child {
+      padding-top: 0;
+    }
+
+    .facts-row:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .facts dt {
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin: 0 0 2px;
+    }
+
+    .facts dd {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    /* Author & Contact */
+    .contact-card {
+      display: grid;
+      grid-template-columns: 152px minmax(0, 1fr);
+      gap: 28px 36px;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    .portrait {
+      display: block;
+      width: 152px;
+      height: auto;
+      border-radius: 4px;
+      box-shadow: 0 10px 24px rgba(28, 30, 34, 0.12);
+    }
+
+    .contact-body h2 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: normal;
+      letter-spacing: 0.01em;
+    }
+
+    .role {
+      margin: 4px 0 0;
+      font-size: 0.98rem;
+      font-style: italic;
+      color: var(--ink-soft);
+    }
+
+    .contact-note {
+      margin: 16px 0 14px;
+      font-size: 0.98rem;
+      color: var(--ink);
+      max-width: 52ch;
+    }
+
+    .email-link {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.95rem;
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(42, 169, 201, 0.5);
+      padding-bottom: 2px;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .email-link:hover,
+    .email-link:focus-visible {
+      color: #0e5468;
+      border-bottom-color: #0e5468;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding-top: 24px;
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 740px) {
+      .page {
+        padding: 36px 20px 44px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
+        padding-bottom: 44px;
+      }
+
+      .cover {
+        max-width: 260px;
+      }
+
+      .hero-text {
+        align-items: center;
+      }
+
+      .tagline {
+        max-width: 38ch;
+      }
+
+      .shops {
+        align-items: center;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      .section {
+        padding: 38px 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .contact-card {
+        grid-template-columns: 1fr;
+        justify-items: start;
+        gap: 20px;
+      }
+
+      .portrait {
+        width: 140px;
+      }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <a class="cover" href="https://www.saxo.com/dk/rablerier_bog_9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Saxo (åbner i nyt vindue)">
-      <img src="Rablerier-niels-karl-nielsen.webp" width="532" height="799" alt="Forsiden af bogen Rablerier af Niels Karl Nielsen">
-    </a>
-    <h1>Rablerier</h1>
-    <p class="author">Niels Karl Nielsen</p>
-    <nav class="shops" aria-label="Hvor bogen kan findes">
-      <p class="shops-label" id="shops-label">Find bogen hos</p>
-      <div class="buttons">
-        <a class="buy" href="https://www.saxo.com/dk/rablerier_bog_9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Saxo (åbner i nyt vindue)">Saxo</a>
-        <a class="buy" href="https://www.plusbog.dk/rablerier-niels-karl-nielsen-9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Plusbog (åbner i nyt vindue)">Plusbog</a>
-        <a class="buy" href="https://imusic.dk/books/9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos iMusic (åbner i nyt vindue)">iMusic</a>
+  <div class="page">
+    <header class="hero">
+      <a class="cover" href="https://www.saxo.com/dk/rablerier_bog_9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Saxo (åbner i nyt vindue)">
+        <img src="images/rablerier-bog.webp" width="755" height="1230" alt="Bogen Rablerier af Niels Karl Nielsen stående på højkant">
+      </a>
+      <div class="hero-text">
+        <h1>Rablerier</h1>
+        <p class="author">Niels Karl Nielsen</p>
+        <p class="tagline">Indfald og udfald fra mig til dig. Fjollerier, profetier, humor, skilsmisse og kærlighed i fortid, nutid og altid.</p>
+        <nav class="shops" aria-labelledby="shops-label">
+          <p class="shops-label" id="shops-label">Find bogen hos</p>
+          <div class="buttons">
+            <a class="buy" href="https://www.saxo.com/dk/rablerier_bog_9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Saxo (åbner i nyt vindue)">Saxo</a>
+            <a class="buy" href="https://www.plusbog.dk/rablerier-niels-karl-nielsen-9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos Plusbog (åbner i nyt vindue)">Plusbog</a>
+            <a class="buy" href="https://imusic.dk/books/9788740991260" target="_blank" rel="noopener noreferrer" aria-label="Rablerier hos iMusic (åbner i nyt vindue)">iMusic</a>
+          </div>
+        </nav>
       </div>
-    </nav>
-  </main>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="about-heading">
+        <h2 class="section-label" id="about-heading">Om bogen</h2>
+        <div class="about-grid">
+          <div class="prose">
+            <p>Med en rå og ærlig fortællestil tager denne erindringsbog læseren med gennem et helt liv, fra barndommens minder om faderens arbejde på slagteriet til alderdommens stille opgør med tabt kærlighed, svigtet fællesskab og en verden, der synes mere og mere splittet.</p>
+            <p>Fortælleren, en selvudnævnt blærerøv med et skarpt blik for både sig selv og samfundet, veksler mellem bitterhed og varme, mellem vrede over grådighed og krig og glæde over musik, natur og familiens nærvær. Det er en bog om aldring, erindring og meningen med det hele, fortalt af en mand, der ikke er bange for at se sandheden i øjnene, selv når den gør ondt.</p>
+            <blockquote class="quote">
+              "Jeg har aldrig råbt i ørkenen, men har ofte gået ved stranden i blæsevejr og råbt mod vinden. Mange gange blev ordene blæst tilbage i min mund, uden at jeg blev klogere af den grund."
+            </blockquote>
+          </div>
+
+          <dl class="facts" aria-label="Fakta om bogen">
+            <div class="facts-row">
+              <dt>Forfatter</dt>
+              <dd>Niels Karl Nielsen</dd>
+            </div>
+            <div class="facts-row">
+              <dt>Format</dt>
+              <dd>Indbundet</dd>
+            </div>
+            <div class="facts-row">
+              <dt>Udgivelse</dt>
+              <dd>2026, Saxo Publish</dd>
+            </div>
+            <div class="facts-row">
+              <dt>ISBN</dt>
+              <dd>978-87-409-9126-0</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="contact-heading">
+        <h2 class="section-label" id="contact-heading">Forfatter og kontakt</h2>
+        <div class="contact-card">
+          <img class="portrait" src="images/niels-karl-nielsen.webp" width="600" height="750" alt="Niels Karl Nielsen på hovedet i balance på en legepladsstang" loading="lazy">
+          <div class="contact-body">
+            <h2>Niels Karl Nielsen</h2>
+            <p class="role">Sanger, tekstforfatter, komponist og foredragsholder.</p>
+            <p class="contact-note">Har du lyst til at skrive direkte til Niels Karl om bogen, et foredrag eller en hilsen, kan han kontaktes på mail:</p>
+            <a class="email-link" href="mailto:karlersanger@gmail.com">karlersanger@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; Niels Karl Nielsen</span>
+      <span>rablerier.dk</span>
+    </footer>
+  </div>
 </body>
 </html>
