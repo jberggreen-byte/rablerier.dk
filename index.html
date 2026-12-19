@@ -362,6 +362,13 @@
         width: 140px;
       }
     }
+
+    .threads { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 36px; }
+    .threads h3 { margin: 0 0 6px; font-size: 1.08rem; font-weight: normal; }
+    .threads h3 span { display: block; font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 4px; }
+    .threads p { margin: 0; font-size: 0.98rem; color: var(--ink); }
+    .threads-close { margin: 28px 0 0; font-style: italic; color: var(--ink-soft); max-width: 60ch; }
+    @media (max-width: 740px) { .threads { grid-template-columns: 1fr; gap: 22px; } }
   </style>
 </head>
 <body>
@@ -416,6 +423,16 @@
             </div>
           </dl>
         </div>
+      </section>
+
+      <section class="section" aria-labelledby="threads-heading">
+        <h2 class="section-label" id="threads-heading">De to hovedspor i bogen</h2>
+        <ul class="threads">
+          <li><h3><span>Erindring</span>Det personlige liv</h3><p>Bogen trækker tråde fra barndommens konkrete minder, som faderens arbejde på slagteriet, frem til alderdommens stille opgør med tabt kærlighed og livets mening.</p></li>
+          <li><h3><span>Samfundskritik</span>Det udadvendte blik</h3><p>Forfatteren retter et skarpt blik mod en verden, der opleves som stadig mere splittet, og retter en direkte vrede mod krig, grådighed og svigtet fællesskab.</p></li>
+          <li><h3><span>Modvægten</span>Musik, natur og familie</h3><p>Midt i alvoren og kritikken fungerer musikken, naturen og familiens nærvær som bogens lyspunkter og det, der i sidste ende giver tilværelsen værdi.</p></li>
+        </ul>
+        <p class="threads-close">Bogen passer godt til dig, hvis du sætter pris på vedkommende livsfilosofi med kant frem for en traditionel, kronologisk selvbiografi.</p>
       </section>
 
       <section class="section" aria-labelledby="contact-heading">
